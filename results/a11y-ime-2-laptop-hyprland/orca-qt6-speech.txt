@@ -1,0 +1,18 @@
+16:09:06.070917 - SPEECH OUTPUT: 'Screen reader on.'{'established': 'False'}
+16:09:10.881454 - SPEECH OUTPUT: 'Text check · Qt'{'established': 'False', 'voice-type': 'default'}
+16:09:10.909527 - SPEECH OUTPUT: 'Name text'{'established': 'False', 'voice-type': 'system'}
+16:09:10.910506 - SPEECH OUTPUT: 'Type here'{'established': 'False', 'voice-type': 'system'}
+16:09:16.124400 - SPEECH OUTPUT: 'H'{'established': 'False',
+16:09:16.140530 - SPEECH OUTPUT: 'i'{'established': 'False',
+16:09:17.633713 - SPEECH OUTPUT: 'Tab'{'established': 'False',
+16:09:17.676048 - SPEECH OUTPUT: 'Enabled check box not checked'{'established': 'False', 'voice-type': 'system'}
+16:09:19.152843 - SPEECH OUTPUT: 'space'{'established': 'False',
+16:09:19.169656 - SPEECH OUTPUT: 'checked'{'established': 'False', 'voice-type': 'system'}
+16:09:20.677652 - SPEECH OUTPUT: 'Tab'{'established': 'False',
+16:09:20.720301 - SPEECH OUTPUT: 'Level slider 0 0 percent.'{'established': 'False', 'voice-type': 'system'}
+16:09:22.206927 - SPEECH OUTPUT: '1'{'established': 'False', 'voice-type': 'default'}
+16:09:23.715214 - SPEECH OUTPUT: 'Tab'{'established': 'False',
+16:09:23.797436 - SPEECH OUTPUT: 'Fruit List with 3 items'{'established': 'False', 'voice-type': 'system'}
+16:09:23.798192 - SPEECH OUTPUT: 'Apple'{'established': 'False', 'voice-type': 'default'}
+16:09:25.317076 - SPEECH OUTPUT: 'Banana'{'established': 'False', 'voice-type': 'default'}
+16:09:26.742820 - SPEECH OUTPUT: 'Screen reader off.'{'established': 'False'}

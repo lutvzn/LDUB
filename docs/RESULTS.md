@@ -295,3 +295,5 @@ Invalid attempts (excluded): qt6 1.
 ## Screen readers and input methods
 
 See [results/a11y-ime-laptop-hyprland/README.md](../results/a11y-ime-laptop-hyprland/README.md): all three accept a Japanese input method and expose their controls to screen readers; GTK offers no AT-SPI action on its check box, and only GTK exposes the list as a list.
+
+Round two, with Orca, IBus, fcitx5, lists and right-to-left text: see [results/a11y-ime-2-laptop-hyprland/README.md](../results/a11y-ime-2-laptop-hyprland/README.md). Lists and Orca work in all three; fcitx5 works in all three, IBus not in Rune on Hyprland; Rune spaces Hebrew letters wrongly; only GTK mirrors its layout from the locale by itself.

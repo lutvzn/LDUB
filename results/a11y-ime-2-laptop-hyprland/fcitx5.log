@@ -1,0 +1,56 @@
+dbus[2]: Unable to set up transient service directory: XDG_RUNTIME_DIR "/tmp/rt" is owned by uid 0, not our uid 5997
+I2026-12-19 19:19:03.710089 instance.cpp:693] Starting fcitx5 5.1.25
+I2026-12-19 19:19:03.720701 instance.cpp:1512] Override Enabled Addons: {}
+I2026-12-19 19:19:03.720715 instance.cpp:1513] Override Disabled Addons: {}
+I2026-12-19 19:19:03.731153 addonmanager.cpp:208] Loaded addon wayland
+I2026-12-19 19:19:03.737135 addonmanager.cpp:208] Loaded addon xcb
+I2026-12-19 19:19:03.739232 addonmanager.cpp:208] Loaded addon quickphrase
+I2026-12-19 19:19:03.739870 keyboard.cpp:229] Attempting to load keyboard from: ["/usr/share/xkeyboard-config-2"] Rule: evdev
+I2026-12-19 19:19:03.743603 addonmanager.cpp:208] Loaded addon keyboard
+I2026-12-19 19:19:03.744765 addonmanager.cpp:208] Loaded addon dbus
+I2026-12-19 19:19:03.745522 addonmanager.cpp:208] Loaded addon dbusfrontend
+I2026-12-19 19:19:03.746395 addonmanager.cpp:208] Loaded addon fcitx4frontend
+I2026-12-19 19:19:03.746799 addonmanager.cpp:208] Loaded addon imselector
+I2026-12-19 19:19:03.747754 addonmanager.cpp:208] Loaded addon ibusfrontend
+I2026-12-19 19:19:03.748529 addonmanager.cpp:208] Loaded addon clipboard
+I2026-12-19 19:19:03.749344 addonmanager.cpp:208] Loaded addon waylandim
+I2026-12-19 19:19:03.749797 addonmanager.cpp:208] Loaded addon unicode
+I2026-12-19 19:19:03.750955 addonmanager.cpp:208] Loaded addon xim
+I2026-12-19 19:19:03.766640 inputmethodmanager.cpp:213] Found 753 input method(s) in addon keyboard
+I2026-12-19 19:19:03.767446 addonmanager.cpp:208] Loaded addon kimpanel
+I2026-12-19 19:19:03.767916 addonmanager.cpp:208] Loaded addon virtualkeyboard
+I2026-12-19 19:19:03.806005 classicui.cpp:110] Created classicui for wayland display:
+I2026-12-19 19:19:03.806032 addonmanager.cpp:208] Loaded addon classicui
+I2026-12-19 19:19:03.807033 addonmanager.cpp:208] Loaded addon notificationitem
+I2026-12-19 19:19:03.807713 addonmanager.cpp:208] Loaded addon notifications
+I2026-12-19 19:19:03.809335 dbusmodule.cpp:844] Service name change: org.fcitx.Fcitx5  :1.0
+I2026-12-19 19:19:03.809363 kimpanel.cpp:138] Kimpanel new owner: 
+I2026-12-19 19:19:03.809371 virtualkeyboard.cpp:230] VirtualKeyboard new owner: 
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+I2026-12-19 19:19:03.817787 addonmanager.cpp:208] Loaded addon anthy
+Anthy: Failed to create profile directory
+I2026-12-19 19:19:13.951479 waylandmodule.cpp:701] Wayland self diagnose information
+I2026-12-19 19:19:13.952075 waylandmodule.cpp:702] Using Wayland native input method protocol: 1
+I2026-12-19 19:19:13.952108 waylandmodule.cpp:704] Toolkit specific environment variable detected by process:
+I2026-12-19 19:19:13.952115 waylandmodule.cpp:706] GTK_IM_MODULE=
+I2026-12-19 19:19:13.952122 waylandmodule.cpp:707] QT_IM_MODULE=
+I2026-12-19 19:19:13.952129 waylandmodule.cpp:708] QT_IM_MODULES=
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory
+Anthy: Failed to create profile directory

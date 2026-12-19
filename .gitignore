@@ -7,3 +7,4 @@
 !/results/hyprland-*/
 !/results/niri-*/
 !/results/a11y-ime-*/
+results/**/*.debug

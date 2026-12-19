@@ -1,4 +1,4 @@
-//! GTK 4: an Entry, a CheckButton and a Scale, printing each change.
+//! GTK 4: an Entry, a CheckButton, a Scale and a short ListBox, printing each change.
 
 // cxx-qt's build script links its Qt init code into every binary of this crate.
 use cxx_qt as _;
@@ -26,11 +26,17 @@ fn main() -> glib::ExitCode {
         column.append(&entry);
         column.append(&check);
         column.append(&scale);
+        let list = gtk::ListBox::new();
+        list.update_property(&[gtk::accessible::Property::Label("Fruit")]);
+        for name in ["Apple", "Banana", "Cherry"] {
+            list.append(&gtk::Label::new(Some(name)));
+        }
+        column.append(&list);
         let window = gtk::ApplicationWindow::builder()
             .application(app)
             .title("Text check · GTK")
             .default_width(480)
-            .default_height(240)
+            .default_height(360)
             .child(&column)
             .build();
         window.present();

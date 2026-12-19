@@ -1,0 +1,13 @@
+16:06:22.150792 - SPEECH OUTPUT: 'Screen reader on.'{'established': 'False'}
+16:06:23.015369 - SPEECH OUTPUT: 'Text check · GTK'{'established': 'False', 'voice-type': 'default'}
+16:06:23.074394 - SPEECH OUTPUT: 'Name text'{'established': 'False', 'voice-type': 'system'}
+16:06:23.075867 - SPEECH OUTPUT: 'Type here'{'established': 'False', 'voice-type': 'default'}
+16:06:23.076489 - SPEECH OUTPUT: 'opens popup'{'established': 'False', 'voice-type': 'system'}
+16:06:29.816135 - SPEECH OUTPUT: 'Enabled check box not checked'{'established': 'False', 'voice-type': 'system'}
+16:06:31.319238 - SPEECH OUTPUT: 'checked'{'established': 'False', 'voice-type': 'system'}
+16:06:32.861722 - SPEECH OUTPUT: 'Level horizontal slider 0 0 percent.'{'established': 'False', 'voice-type': 'system'}
+16:06:34.360238 - SPEECH OUTPUT: '1'{'established': 'False', 'voice-type': 'default'}
+16:06:35.910369 - SPEECH OUTPUT: 'Fruit List with 3 items'{'established': 'False', 'voice-type': 'system'}
+16:06:35.911162 - SPEECH OUTPUT: 'Apple'{'established': 'False', 'voice-type': 'default'}
+16:06:37.448710 - SPEECH OUTPUT: 'Banana'{'established': 'False', 'voice-type': 'default'}
+16:06:38.898142 - SPEECH OUTPUT: 'Screen reader off.'{'established': 'False'}
