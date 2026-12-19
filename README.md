@@ -84,6 +84,8 @@ Each app also runs interactively (`target/release/ldub-gtk4`, etc.) with a page 
 
 ## Output
 
+All published result sets and their differences are indexed in [docs/RESULTS.md](docs/RESULTS.md).
+
 - `raw.jsonl`: one `meta` record (revision, build info, toolkit packages, CPU, GPUs, drivers, OS, compositor and
   outputs, power settings, renderer environment, protocol, asset hashes, workload differences). Then for every run:
   `run_start`, the 250 ms `sample`s (`/proc/<pid>/stat` ticks, `smaps_rollup` RSS/PSS, deduplicated DRM clients) and
