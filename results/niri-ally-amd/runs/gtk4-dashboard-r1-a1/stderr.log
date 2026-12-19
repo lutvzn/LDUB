@@ -1,0 +1,2 @@
+
+(ldub-gtk4:12330): Gdk-WARNING **: 01:43:13.929: vkAcquireNextImageKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)

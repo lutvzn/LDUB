@@ -1,0 +1,6 @@
+{"e":"note","key":"mounted","value":"baseline"}
+{"e":"note","key":"renderer","value":"GskVulkanRenderer"}
+{"e":"present","ns":147338405004000,"refresh_ns":6061000,"seq":null}
+{"e":"unpresented","ns":147338414483841}
+{"e":"unpresented","ns":147338420322930}
+{"e":"ready","ns":147338420329719,"assets":0}

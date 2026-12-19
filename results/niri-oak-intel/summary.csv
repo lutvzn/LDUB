@@ -1,0 +1,77 @@
+framework,page,metric,unit,median,min,max,valid_runs,total_runs,software_runs,note,workload_difference
+gtk4,baseline,cpu_pct,%,0.0000,0.0000,0.0667,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,discarded_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,gpu_copy_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,gpu_render_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,gpu_video-enhance_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,gpu_video_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,interval_median_ms,ms,,,,0,3,0,unsupported: static page,Native GTK (Adwaita) styling.
+gtk4,baseline,interval_p95_ms,ms,,,,0,3,0,unsupported: static page,Native GTK (Adwaita) styling.
+gtk4,baseline,open_first_frame_ms,ms,140.0272,130.5035,142.2249,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,open_ready_ms,ms,145.0364,141.3446,147.7913,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,presented_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,pss_median_mib,MiB,28.4463,27.6387,28.8994,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,pss_peak_mib,MiB,28.4492,27.6426,28.9023,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,rss_median_mib,MiB,53.8164,52.5430,54.0547,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,baseline,rss_peak_mib,MiB,53.9414,52.6680,54.1797,3,3,0,,Native GTK (Adwaita) styling.
+gtk4,dashboard,cpu_pct,%,51.5999,51.2678,51.6668,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,discarded_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,gpu_copy_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,gpu_render_pct[i915 0000:00:02.0],%,4.6147,4.5682,4.6820,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,gpu_video-enhance_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,gpu_video_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,interval_median_ms,ms,16.6810,16.6810,16.6810,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,interval_p95_ms,ms,16.6890,16.6880,16.6890,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,open_first_frame_ms,ms,234.9119,231.3939,235.1012,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,open_ready_ms,ms,247.6176,246.4961,248.0033,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,presented_per_s,1/s,59.8666,59.8013,59.9335,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,pss_median_mib,MiB,39.7930,39.6426,39.9131,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,pss_peak_mib,MiB,40.8574,40.8350,41.1143,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,rss_median_mib,MiB,65.1953,65.0000,65.3828,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+gtk4,dashboard,rss_peak_mib,MiB,66.4570,66.3359,66.5469,3,3,0,,"GTK draws the SVG tiles as vectors through GtkSvg and scales 128 px PNG textures while drawing; Qt (sourceSize) and Rune (svg, load_scaled) rasterize both at display size when loading. Native GTK (Adwaita) styling."
+qt6,baseline,cpu_pct,%,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,discarded_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,gpu_copy_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,gpu_render_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,gpu_video-enhance_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,gpu_video_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,interval_median_ms,ms,,,,0,3,0,unsupported: static page,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,interval_p95_ms,ms,,,,0,3,0,unsupported: static page,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,open_first_frame_ms,ms,215.2576,213.9190,221.2912,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,open_ready_ms,ms,223.5618,222.4082,227.8563,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,presented_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,pss_median_mib,MiB,74.4951,74.1572,80.5830,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,pss_peak_mib,MiB,74.4951,74.1572,80.5830,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,rss_median_mib,MiB,115.7422,115.6602,122.2266,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,baseline,rss_peak_mib,MiB,115.7422,115.6602,122.2266,3,3,0,,"Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+qt6,dashboard,,,,,,0,9,0,no valid runs,"Qt uses its time-based animation driver (QSG_USE_SIMPLE_ANIMATION_DRIVER) so animations keep the shared script under load. Qt Animators run on the render thread, so tile values are not readable; tile checkpoints are verified by screenshots. Qt Quick Controls Fusion style, selected at compile time, with the platform palette."
+rune,baseline,cpu_pct,%,0.0000,0.0000,0.0667,3,3,0,,rune-kit neutral styling.
+rune,baseline,discarded_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,rune-kit neutral styling.
+rune,baseline,gpu_copy_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,rune-kit neutral styling.
+rune,baseline,gpu_render_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,rune-kit neutral styling.
+rune,baseline,gpu_video-enhance_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,rune-kit neutral styling.
+rune,baseline,gpu_video_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,rune-kit neutral styling.
+rune,baseline,interval_median_ms,ms,,,,0,3,0,unsupported: static page,rune-kit neutral styling.
+rune,baseline,interval_p95_ms,ms,,,,0,3,0,unsupported: static page,rune-kit neutral styling.
+rune,baseline,open_first_frame_ms,ms,90.0593,89.0984,104.2570,3,3,0,,rune-kit neutral styling.
+rune,baseline,open_ready_ms,ms,90.9712,89.8580,105.2996,3,3,0,,rune-kit neutral styling.
+rune,baseline,presented_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,rune-kit neutral styling.
+rune,baseline,pss_median_mib,MiB,46.2715,46.0195,46.8350,3,3,0,,rune-kit neutral styling.
+rune,baseline,pss_peak_mib,MiB,46.2715,46.0195,46.8350,3,3,0,,rune-kit neutral styling.
+rune,baseline,rss_median_mib,MiB,52.1094,51.7773,52.4336,3,3,0,,rune-kit neutral styling.
+rune,baseline,rss_peak_mib,MiB,52.1094,51.7773,52.4336,3,3,0,,rune-kit neutral styling.
+rune,dashboard,cpu_pct,%,54.8001,54.7334,56.8000,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,discarded_per_s,1/s,0.0000,0.0000,0.0000,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,gpu_copy_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,gpu_render_pct[i915 0000:00:02.0],%,5.7051,5.6573,6.0228,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,gpu_video-enhance_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,gpu_video_pct[i915 0000:00:02.0],%,0.0000,0.0000,0.0000,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,interval_median_ms,ms,16.6808,16.6800,16.6810,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,interval_p95_ms,ms,16.6880,16.6880,16.6882,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,open_first_frame_ms,ms,136.6091,130.9033,159.0206,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,open_ready_ms,ms,137.2365,131.5069,159.6657,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,presented_per_s,1/s,59.9334,59.9334,59.9334,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,pss_median_mib,MiB,60.8252,60.7168,60.9639,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,pss_peak_mib,MiB,61.5244,61.4434,61.6709,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,rss_median_mib,MiB,66.5508,66.5469,66.6914,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."
+rune,dashboard,rss_peak_mib,MiB,67.2773,67.2461,67.3984,3,3,0,,"Rune sequences run in its compositor, so tile values are not readable; tile checkpoints are verified by screenshots. rune-kit neutral styling."

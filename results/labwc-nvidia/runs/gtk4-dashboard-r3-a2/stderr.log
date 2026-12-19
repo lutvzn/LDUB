@@ -1,0 +1,18 @@
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:13.028: vkQueuePresentKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:13.038: vkQueuePresentKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:13.042: vkQueuePresentKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:13.050: vkAcquireNextImageKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:15.588: Duplicate call to gdk_frame_timings_presented() with different values: presentation time is 6.63ms off from expected
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:20.546: vkQueuePresentKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:25.546: vkQueuePresentKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:30.550: vkQueuePresentKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)
+
+(ldub-gtk4:2052512): Gdk-WARNING **: 23:59:35.548: vkAcquireNextImageKHR(): A swapchain no longer matches the surface properties exactly, but can still be used to present to the surface successfully. (VK_SUBOPTIMAL_KHR) (1000001003)

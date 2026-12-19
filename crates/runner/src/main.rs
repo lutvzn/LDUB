@@ -2,6 +2,8 @@
 //! from /proc, and writes raw JSON Lines plus CSV summaries.
 
 mod gpu;
+mod hypr;
+mod labwc;
 mod meta;
 mod niri;
 mod pointer;

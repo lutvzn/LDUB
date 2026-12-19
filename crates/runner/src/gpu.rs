@@ -4,11 +4,12 @@
 use serde_json::{Value, json};
 use std::path::Path;
 
-pub const MODES: [&str; 4] = ["default", "intel", "nvidia", "cpu"];
+pub const MODES: [&str; 5] = ["default", "intel", "amd", "nvidia", "cpu"];
 const EGL_MESA: &str = "/usr/share/glvnd/egl_vendor.d/50_mesa.json";
 const EGL_NVIDIA: &str = "/usr/share/glvnd/egl_vendor.d/10_nvidia.json";
 const VK_LAVAPIPE: &str = "/usr/share/vulkan/icd.d/lvp_icd.x86_64.json";
 const VK_INTEL: &str = "/usr/share/vulkan/icd.d/intel_icd.x86_64.json";
+const VK_AMD: &str = "/usr/share/vulkan/icd.d/radeon_icd.x86_64.json";
 const VK_NVIDIA: &str = "/usr/share/vulkan/icd.d/nvidia_icd.x86_64.json";
 
 /// PCI slot of the first DRM card bound to one of `drivers`.
@@ -35,6 +36,13 @@ pub fn setup(mode: &str) -> Result<Value, String> {
             (vec![
                 ("VK_DRIVER_FILES", need(VK_INTEL)?), ("__EGL_VENDOR_LIBRARY_FILENAMES", need(EGL_MESA)?),
                 ("WGPU_ADAPTER_NAME", "Intel".into()),
+            ], Some(slot))
+        }
+        "amd" => {
+            let slot = card(&["amdgpu"]).ok_or("amd: no amdgpu GPU")?;
+            (vec![
+                ("VK_DRIVER_FILES", need(VK_AMD)?), ("__EGL_VENDOR_LIBRARY_FILENAMES", need(EGL_MESA)?),
+                ("WGPU_ADAPTER_NAME", "AMD".into()),
             ], Some(slot))
         }
         "nvidia" => {

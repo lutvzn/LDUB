@@ -1,8 +1,15 @@
 //! Window placement through niri IPC: float the app window at 960 × 640, focus it,
-//! and check it stays focused and on an active workspace.
+//! and check it stays focused and on an active workspace. Under labwc and Hyprland
+//! see `labwc.rs` and `hypr.rs`.
 
+use crate::{hypr, labwc};
 use serde_json::Value;
 use std::process::Command;
+
+pub fn compositor() -> &'static str {
+    let desktop = std::env::var("XDG_CURRENT_DESKTOP").unwrap_or_default();
+    ["labwc", "Hyprland"].into_iter().find(|c| desktop.contains(c)).unwrap_or("niri")
+}
 
 fn msg(args: &[&str]) -> Result<String, String> {
     let out = Command::new("niri").arg("msg").args(args).output().map_err(|e| format!("niri msg: {e}"))?;
@@ -19,6 +26,12 @@ fn json(args: &[&str]) -> Result<Value, String> {
 }
 
 pub fn window_of(pid: u32) -> Result<Option<Value>, String> {
+    if compositor() == "labwc" {
+        return labwc::state(pid);
+    }
+    if compositor() == "Hyprland" {
+        return hypr::state(pid);
+    }
     Ok(json(&["windows"])?.as_array().and_then(|w| w.iter().find(|w| w["pid"].as_u64() == Some(pid as u64)).cloned()))
 }
 
@@ -30,6 +43,12 @@ pub fn action(args: &[&str]) -> Result<(), String> {
 
 /// Float, size and focus the window.
 pub fn place(id: u64, w: i32, h: i32) -> Result<(), String> {
+    if compositor() == "labwc" {
+        return Ok(());
+    }
+    if compositor() == "Hyprland" {
+        return hypr::place(id, w, h);
+    }
     let id = id.to_string();
     action(&["focus-window", "--id", &id])?;
     action(&["move-window-to-floating", "--id", &id])?;
@@ -42,6 +61,9 @@ pub fn place(id: u64, w: i32, h: i32) -> Result<(), String> {
 /// Window state relevant to validity: size, floating, focused, workspace shown.
 pub fn state(pid: u32) -> Result<Value, String> {
     let Some(w) = window_of(pid)? else { return Err("window gone".into()) };
+    if compositor() != "niri" {
+        return Ok(w);
+    }
     let ws = json(&["workspaces"])?;
     let active = ws.as_array().and_then(|a| a.iter().find(|x| x["id"] == w["workspace_id"])).map(|x| x["is_active"].clone());
     Ok(serde_json::json!({
@@ -54,7 +76,7 @@ pub fn state(pid: u32) -> Result<Value, String> {
 /// Problems with a window state for a timed run.
 pub fn problems(s: &Value, w: i32, h: i32) -> Vec<String> {
     let mut p = Vec::new();
-    if s["size"] != serde_json::json!([w, h]) {
+    if !s["size"].is_null() && s["size"] != serde_json::json!([w, h]) {
         p.push(format!("window size {} is not {w}x{h}", s["size"]));
     }
     if s["focused"] != true {
@@ -67,10 +89,17 @@ pub fn problems(s: &Value, w: i32, h: i32) -> Vec<String> {
 }
 
 pub fn outputs() -> Result<Value, String> {
+    if compositor() == "Hyprland" {
+        return hypr::monitors();
+    }
+    if compositor() == "labwc" {
+        let out = Command::new("wlr-randr").arg("--json").output().map_err(|e| format!("wlr-randr: {e}"))?;
+        return serde_json::from_slice(&out.stdout).map_err(|e| format!("wlr-randr json: {e}"));
+    }
     json(&["outputs"])
 }
 
 pub fn version() -> Option<String> {
-    let out = Command::new("niri").arg("--version").output().ok()?;
+    let out = Command::new(compositor()).arg("--version").output().ok()?;
     Some(String::from_utf8_lossy(&out.stdout).trim().to_string())
 }

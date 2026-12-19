@@ -1,0 +1,25 @@
+run,framework,page,rep,attempt,status,reasons
+gtk4-baseline-r1-a1,gtk4,baseline,1,1,valid,
+qt6-baseline-r1-a1,qt6,baseline,1,1,valid,
+rune-baseline-r1-a1,rune,baseline,1,1,valid,
+qt6-dashboard-r1-a1,qt6,dashboard,1,1,invalid,"checkpoint failed: dashboard:list-down@1.271: offset=1567.520, expected 1646.757±64; checkpoint failed: dashboard:list-down@1.280: offset=1579.765, expected 1666.762±64; checkpoint failed: dashboard:sweep@0.796: a=48.161, expected 55.240±5; checkpoint failed: dashboard:sweep@0.797: a=49.885, expected 55.429±5; checkpoint failed: dashboard:sweep@0.831: a=52.528, expected 59.275±5"
+rune-dashboard-r1-a1,rune,dashboard,1,1,valid,
+gtk4-dashboard-r1-a1,gtk4,dashboard,1,1,valid,
+qt6-baseline-r2-a1,qt6,baseline,2,1,valid,
+rune-baseline-r2-a1,rune,baseline,2,1,valid,
+gtk4-baseline-r2-a1,gtk4,baseline,2,1,valid,
+rune-dashboard-r2-a1,rune,dashboard,2,1,valid,
+gtk4-dashboard-r2-a1,gtk4,dashboard,2,1,valid,
+qt6-dashboard-r2-a1,qt6,dashboard,2,1,invalid,"checkpoint failed: dashboard:list-down@1.284: offset=1581.984, expected 1675.508±64; checkpoint failed: dashboard:list-down@1.296: offset=1615.739, expected 1700.812±64; checkpoint failed: dashboard:sweep@0.795: a=48.161, expected 55.160±5; checkpoint failed: dashboard:sweep@0.800: a=48.046, expected 55.735±5"
+rune-baseline-r3-a1,rune,baseline,3,1,valid,
+gtk4-baseline-r3-a1,gtk4,baseline,3,1,valid,
+qt6-baseline-r3-a1,qt6,baseline,3,1,valid,
+gtk4-dashboard-r3-a1,gtk4,dashboard,3,1,valid,
+qt6-dashboard-r3-a1,qt6,dashboard,3,1,invalid,"checkpoint failed: dashboard:list-down@1.281: offset=1583.117, expected 1667.529±64; checkpoint failed: dashboard:list-down@1.286: offset=1603.358, expected 1679.876±64; checkpoint failed: dashboard:sweep@0.784: a=46.211, expected 53.880±5; checkpoint failed: dashboard:sweep@0.786: a=48.161, expected 54.109±5"
+rune-dashboard-r3-a1,rune,dashboard,3,1,valid,
+qt6-dashboard-r1-a2,qt6,dashboard,1,2,invalid,"checkpoint failed: dashboard:list-down@1.275: offset=1573.064, expected 1654.699±64; checkpoint failed: dashboard:list-down@1.285: offset=1581.984, expected 1677.310±64; checkpoint failed: dashboard:list-down@1.289: offset=1608.972, expected 1686.823±64; checkpoint failed: dashboard:sweep@0.785: a=46.211, expected 53.971±5; checkpoint failed: dashboard:sweep@0.789: a=48.161, expected 54.472±5; checkpoint failed: dashboard:sweep@0.792: a=48.161, expected 54.768±5"
+qt6-dashboard-r2-a2,qt6,dashboard,2,2,invalid,"checkpoint failed: dashboard:list-down@1.284: offset=1580.866, expected 1673.985±64; checkpoint failed: dashboard:list-down@1.312: offset=1651.618, expected 1735.530±64; checkpoint failed: dashboard:sweep@0.783: a=46.211, expected 53.795±5; checkpoint failed: dashboard:sweep@0.796: a=50.115, expected 55.329±5; checkpoint failed: dashboard:sweep@0.824: a=50.690, expected 58.408±5"
+qt6-dashboard-r3-a2,qt6,dashboard,3,2,invalid,"checkpoint failed: dashboard:list-down@1.273: offset=1571.976, expected 1651.487±64; checkpoint failed: dashboard:list-down@1.284: offset=1605.601, expected 1675.539±64; checkpoint failed: dashboard:sweep@0.787: a=48.046, expected 54.253±5; checkpoint failed: dashboard:sweep@0.790: a=48.161, expected 54.536±5; checkpoint failed: dashboard:sweep@0.794: a=50.000, expected 55.007±5"
+qt6-dashboard-r1-a3,qt6,dashboard,1,3,invalid,"checkpoint failed: dashboard:list-down@1.288: offset=1606.718, expected 1683.924±64; checkpoint failed: dashboard:list-down@1.293: offset=1613.468, expected 1694.461±64; checkpoint failed: dashboard:list-down@1.299: offset=1618.016, expected 1708.178±64; checkpoint failed: dashboard:sweep@0.788: a=48.276, expected 54.313±5; checkpoint failed: dashboard:sweep@0.789: a=48.046, expected 54.421±5; checkpoint failed: dashboard:sweep@0.798: a=48.046, expected 55.541±5"
+qt6-dashboard-r2-a3,qt6,dashboard,2,3,invalid,"checkpoint failed: dashboard:list-down@1.280: offset=1577.517, expected 1666.324±64; checkpoint failed: dashboard:sweep@0.785: a=48.161, expected 54.065±5; checkpoint failed: dashboard:sweep@0.791: a=48.161, expected 54.673±5; checkpoint failed: dashboard:sweep@0.796: a=48.161, expected 55.317±5"
+qt6-dashboard-r3-a3,qt6,dashboard,3,3,invalid,"checkpoint failed: dashboard:list-down@1.284: offset=1603.358, expected 1675.572±64; checkpoint failed: dashboard:list-down@1.293: offset=1611.242, expected 1693.766±64; checkpoint failed: dashboard:list-down@1.337: offset=1719.018, expected 1791.852±64; checkpoint failed: dashboard:sweep@0.795: a=48.046, expected 55.189±5; checkpoint failed: dashboard:sweep@0.797: a=49.770, expected 55.339±5; checkpoint failed: dashboard:sweep@0.840: a=51.954, expected 60.229±5"

@@ -3,3 +3,6 @@
 /results/*
 !/results/v2-*/
 .qmlls.ini
+!/results/labwc-*/
+!/results/hyprland-*/
+!/results/niri-*/

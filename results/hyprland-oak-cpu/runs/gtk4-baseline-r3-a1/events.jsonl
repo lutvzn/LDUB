@@ -1,0 +1,11 @@
+{"e":"note","key":"mounted","value":"baseline"}
+{"e":"note","key":"renderer","value":"GskVulkanRenderer"}
+{"e":"present","ns":5944042337000,"refresh_ns":6061000,"seq":null}
+{"e":"ready","ns":5944051643316,"assets":0}
+{"e":"present","ns":5944060519000,"refresh_ns":6061000,"seq":null}
+{"e":"unpresented","ns":5944063575615}
+{"e":"unpresented","ns":5944063576106}
+{"e":"unpresented","ns":5944083805559}
+{"e":"present","ns":5944090822000,"refresh_ns":6061000,"seq":null}
+{"e":"unpresented","ns":5944103781727}
+{"e":"unpresented","ns":5967052098885}

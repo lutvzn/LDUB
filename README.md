@@ -18,7 +18,9 @@ frames for two pages: an empty **Baseline** and a busy **Dashboard**. [PLAN.md](
 
 ## Prerequisites
 
-- Linux, Wayland session on **niri** (the runner places windows with `niri msg`). `grim` for screenshots.
+- Linux, Wayland session on **niri**, **Hyprland** (0.57, Lua dispatch) or **labwc**. The runner places windows with
+  `niri msg` or `hyprctl`; labwc needs `wlr-randr`, and its runs check focus and visibility but not window size.
+  `grim` for screenshots.
 - Runtime libraries: GTK 4.24, Qt 6.11 (qtbase, qtdeclarative, qtsvg, qtwayland), Vulkan/GL drivers.
 - Building: `podman`. Builds run in `tools/Containerfile` (Fedora 45: Rust 1.100, lld, GTK 4.24 and Qt 6.11.2 devel
   pinned to the host's runtime versions). The repo is mounted at the same path, and the binaries run on the host.
@@ -48,6 +50,7 @@ on the Intel GPU that drives the panel.
 | --- | --- | --- |
 | `default` | none (each toolkit's own choice; the Intel GPU on this laptop) | nothing extra |
 | `intel` | `VK_DRIVER_FILES`=Intel ICD, `__EGL_VENDOR_LIBRARY_FILENAMES`=Mesa, `WGPU_ADAPTER_NAME=Intel` | DRM client on the Intel GPU, no NVIDIA context |
+| `amd` | `VK_DRIVER_FILES`=RADV ICD, Mesa EGL, `WGPU_ADAPTER_NAME=AMD` | DRM client on the AMD GPU, no NVIDIA context |
 | `nvidia` | PRIME offload (`__NV_PRIME_RENDER_OFFLOAD=1`, `__GLX_VENDOR_LIBRARY_NAME=nvidia`), `VK_DRIVER_FILES`=NVIDIA ICD, EGL vendor NVIDIA, `WGPU_ADAPTER_NAME=NVIDIA` | listed by `nvidia-smi pmon` during warmup |
 | `cpu` | only Mesa software drivers: `VK_DRIVER_FILES`=lavapipe, `LIBGL_ALWAYS_SOFTWARE=1`, `WGPU_ADAPTER_NAME=llvmpipe`, `RUNE_CPU_FIRST=off` | no DRM client, no NVIDIA context |
 

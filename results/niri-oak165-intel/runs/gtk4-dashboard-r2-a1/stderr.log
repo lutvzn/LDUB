@@ -1,0 +1,2 @@
+
+(ldub-gtk4:7980): Gdk-WARNING **: 02:04:49.345: Duplicate call to gdk_frame_timings_presented() with different values: presentation time is 6.61ms off from expected

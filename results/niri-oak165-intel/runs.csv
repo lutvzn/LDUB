@@ -1,0 +1,23 @@
+run,framework,page,rep,attempt,status,reasons
+gtk4-baseline-r1-a1,gtk4,baseline,1,1,valid,
+qt6-baseline-r1-a1,qt6,baseline,1,1,valid,
+rune-baseline-r1-a1,rune,baseline,1,1,valid,
+qt6-dashboard-r1-a1,qt6,dashboard,1,1,invalid,"checkpoint failed: dashboard:sweep@0.783: a=48.736, expected 53.833±5; checkpoint failed: dashboard:sweep@0.785: a=48.851, expected 54.049±5"
+rune-dashboard-r1-a1,rune,dashboard,1,1,valid,
+gtk4-dashboard-r1-a1,gtk4,dashboard,1,1,valid,
+qt6-baseline-r2-a1,qt6,baseline,2,1,valid,
+rune-baseline-r2-a1,rune,baseline,2,1,valid,
+gtk4-baseline-r2-a1,gtk4,baseline,2,1,valid,
+rune-dashboard-r2-a1,rune,dashboard,2,1,valid,
+gtk4-dashboard-r2-a1,gtk4,dashboard,2,1,valid,
+qt6-dashboard-r2-a1,qt6,dashboard,2,1,valid,
+rune-baseline-r3-a1,rune,baseline,3,1,valid,
+gtk4-baseline-r3-a1,gtk4,baseline,3,1,valid,
+qt6-baseline-r3-a1,qt6,baseline,3,1,valid,
+gtk4-dashboard-r3-a1,gtk4,dashboard,3,1,valid,
+qt6-dashboard-r3-a1,qt6,dashboard,3,1,invalid,"checkpoint failed: dashboard:sweep@0.784: a=48.736, expected 53.931±5"
+rune-dashboard-r3-a1,rune,dashboard,3,1,valid,
+qt6-dashboard-r1-a2,qt6,dashboard,1,2,invalid,"checkpoint failed: dashboard:list-down@1.273: offset=1583.199, expected 1651.274±64; checkpoint failed: dashboard:sweep@0.776: a=47.358, expected 53.002±5; checkpoint failed: dashboard:sweep@0.804: a=51.034, expected 56.154±5"
+qt6-dashboard-r3-a2,qt6,dashboard,3,2,invalid,"checkpoint failed: dashboard:sweep@0.784: a=48.851, expected 53.856±5"
+qt6-dashboard-r1-a3,qt6,dashboard,1,3,invalid,"checkpoint failed: dashboard:sweep@0.783: a=48.736, expected 53.741±5"
+qt6-dashboard-r3-a3,qt6,dashboard,3,3,invalid,"checkpoint failed: dashboard:list-down@1.283: offset=1607.834, expected 1673.406±64; checkpoint failed: dashboard:sweep@0.774: a=47.358, expected 52.774±5"

@@ -140,7 +140,7 @@ fn renderer_env() -> Value {
 
 fn niri_info() -> Value {
     let outputs = crate::niri::outputs().ok();
-    json!({"name": "niri", "version": crate::niri::version(), "outputs": outputs})
+    json!({"name": crate::niri::compositor(), "version": crate::niri::version(), "outputs": outputs})
 }
 
 pub fn clk_tck() -> u64 {

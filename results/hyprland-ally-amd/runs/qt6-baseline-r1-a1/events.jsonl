@@ -1,0 +1,14 @@
+{"e":"note","key":"presentation_clock","value":"1"}
+{"e":"discard","ns":9270062866355}
+{"e":"present","ns":9270064685000,"refresh_ns":8333402,"seq":1107408}
+{"e":"present","ns":9270073020000,"refresh_ns":8333402,"seq":1107409}
+{"e":"ready","ns":9270081253390,"assets":0}
+{"e":"present","ns":9270081352000,"refresh_ns":8333402,"seq":1107410}
+{"e":"present","ns":9270089687000,"refresh_ns":8333402,"seq":1107411}
+{"e":"present","ns":9270098020000,"refresh_ns":8333402,"seq":1107412}
+{"e":"present","ns":9270106350000,"refresh_ns":8333402,"seq":1107413}
+{"e":"present","ns":9270114682000,"refresh_ns":8333402,"seq":1107414}
+{"e":"present","ns":9270123017000,"refresh_ns":8333402,"seq":1107415}
+{"e":"present","ns":9270131352000,"refresh_ns":8333402,"seq":1107416}
+{"e":"present","ns":9270139684000,"refresh_ns":8333402,"seq":1107417}
+{"e":"present","ns":9270148017000,"refresh_ns":8333402,"seq":1107418}

@@ -327,7 +327,7 @@ fn device_problems(run: &Run) -> Vec<String> {
         run.samples.iter().filter_map(|s| s["drm"].as_array()).flatten().filter_map(|c| c["pdev"].as_str()).collect();
     let mut why = Vec::new();
     match gpu["mode"].as_str() {
-        Some("intel") => {
+        Some("intel" | "amd") => {
             let want = gpu["pdev"].as_str().unwrap_or("?");
             if !pdevs.contains(&want) {
                 why.push(format!("no DRM client on {want}"));
@@ -337,7 +337,7 @@ fn device_problems(run: &Run) -> Vec<String> {
         Some("cpu") if !pdevs.is_empty() => why.push(format!("opened a GPU: {}", pdevs[0])),
         _ => {}
     }
-    if matches!(gpu["mode"].as_str(), Some("intel" | "cpu")) && nvidia == Some(true) {
+    if matches!(gpu["mode"].as_str(), Some("intel" | "amd" | "cpu")) && nvidia == Some(true) {
         why.push("holds an NVIDIA context".into());
     }
     why

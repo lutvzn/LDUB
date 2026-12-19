@@ -32,7 +32,9 @@ Item {
         let next = Infinity
         for (const t of times)
             next = Math.min(next, t > p ? t - p : t + period - p)
-        timer.interval = Math.max(1, Math.ceil(next * 1000))
+        // Short sleeps only: QML timers follow the animation clock, and a 5 s one woke
+        // hundreds of ms late on slower machines.
+        timer.interval = Math.max(1, Math.min(250, Math.ceil(next * 1000)))
         timer.restart()
     }
 
