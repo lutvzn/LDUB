@@ -1,0 +1,10 @@
+[package]
+name = "ldub-gtk4"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "LDUB workload in GTK 4 (gtk4-rs)"
+
+[dependencies]
+ldub-workload.workspace = true
+gtk = { package = "gtk4", version = "0.11", features = ["v4_24"] }

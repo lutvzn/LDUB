@@ -1,0 +1,9 @@
+[package]
+name = "ldub-workload"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shared LDUB pages, fixtures, schedules, checkpoints and event recording"
+
+[dependencies]
+libc = "0.2"

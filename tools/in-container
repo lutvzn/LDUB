@@ -1,0 +1,10 @@
+#!/bin/sh
+# Run a command in the LDUB build container. The repo is mounted at the same
+# path as on the host so paths baked in at build time stay valid on the host.
+set -e
+repo=$(cd "$(dirname "$0")/.." && pwd)
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/ldub/cargo"
+mkdir -p "$cache"
+exec podman run --rm --userns=keep-id --security-opt label=disable \
+    -v "$repo:$repo" -w "$repo" -v "$cache:/cargo" \
+    -e CARGO_TERM_COLOR=never ldub-build "$@"

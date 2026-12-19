@@ -1,0 +1,15 @@
+pos:	0
+flags:	0100002
+mnt_id:	26
+ino:	685
+drm-driver:	xe
+drm-client-id:	3
+drm-pdev:	0000:03:00.0
+drm-total-gtt:	188 KiB
+drm-resident-gtt:	188 KiB
+drm-cycles-rcs:	28257900
+drm-total-cycles-rcs:	22672737083
+drm-cycles-bcs:	0
+drm-total-cycles-bcs:	22672737317
+drm-cycles-ccs:	0
+drm-total-cycles-ccs:	22672737445

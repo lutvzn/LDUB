@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["crates/workload", "crates/runner", "apps/gtk4", "apps/qt6", "apps/rune"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+ldub-workload = { path = "crates/workload" }
+
+# One profile for every binary so release settings match across frameworks.
+[profile.release]
+opt-level = 3
+debug = false
+lto = "thin"
+codegen-units = 16
+panic = "unwind"

@@ -1,0 +1,14 @@
+[package]
+name = "ldub-runner"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Runs the LDUB suite: launches apps, samples /proc and DRM fdinfo, writes raw JSONL and CSV summaries"
+
+[dependencies]
+ldub-workload.workspace = true
+libc = "0.2"
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+wayland-client = "0.31"
+wayland-protocols-wlr = { version = "0.3", features = ["client"] }

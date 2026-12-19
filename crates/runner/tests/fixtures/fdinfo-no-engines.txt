@@ -1,0 +1,7 @@
+pos:	0
+flags:	02104002
+mnt_id:	27
+ino:	1024
+drm-driver:	nvidia-drm
+drm-client-id:	7
+drm-pdev:	0000:01:00.0

@@ -1,0 +1,16 @@
+# Build environment for LDUB. Qt and GTK dev packages come from the Fedora 45
+# base repo so the binaries link against the same versions the host runs.
+FROM registry.fedoraproject.org/fedora:45
+RUN dnf -y --setopt=install_weak_deps=False install \
+        rust cargo clippy rustfmt gcc gcc-c++ git pkgconf-pkg-config \
+        wayland-devel wayland-protocols-devel libxkbcommon-devel \
+        librsvg2-tools python3 \
+    && dnf -y --setopt=install_weak_deps=False --disablerepo=updates install \
+        gtk4-devel \
+        qt6-qtbase-devel-6.11.2 qt6-qtbase-private-devel-6.11.2 \
+        qt6-qtdeclarative-devel-6.11.2 qt6-qtsvg-devel-6.11.2 \
+    && dnf clean all
+# cxx-qt links Qt in an order GNU ld rejects with --as-needed; lld does not care.
+RUN dnf -y --setopt=install_weak_deps=False install lld && dnf clean all
+ENV QMAKE=/usr/bin/qmake6 CARGO_HOME=/cargo
+WORKDIR /src

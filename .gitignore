@@ -1,0 +1,5 @@
+/target/
+/v1-source.tar.gz
+/results/*
+!/results/v2-*/
+.qmlls.ini

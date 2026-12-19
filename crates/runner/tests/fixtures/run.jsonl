@@ -1,0 +1,15 @@
+{"type": "meta", "workload_version": "1", "differences": [{"app": "gtk4", "page": "dashboard", "text": "Test difference."}]}
+{"type": "run_start", "run": "gtk4-dashboard-r1-a1", "app": "gtk4", "page": "dashboard", "rep": 1, "attempt": 1, "clk_tck": 100}
+{"type": "sample", "run": "gtk4-dashboard-r1-a1", "ns": 1000000000, "cpu_ticks": 100, "rss_kb": 102400, "pss_kb": 90000, "drm": [{"driver": "i915", "pdev": "0000:00:02.0", "client": "49", "engines": {"render": 0, "copy": 0}, "capacity": {}, "cycles": {}}]}
+{"type": "sample", "run": "gtk4-dashboard-r1-a1", "ns": 2000000000, "cpu_ticks": 110, "rss_kb": 122880, "pss_kb": 91000, "drm": [{"driver": "i915", "pdev": "0000:00:02.0", "client": "49", "engines": {"render": 100000000, "copy": 0}, "capacity": {}, "cycles": {}}]}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "ready", "ns": 500000000, "assets": 36}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 1000000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 1006000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 1012000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 1012000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 1018000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 1024000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "present", "ns": 2500000000, "refresh_ns": 6060606, "seq": null}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "discard", "ns": 1500000000}
+{"type": "event", "run": "gtk4-dashboard-r1-a1", "e": "check", "ns": 1200000000, "name": "tiles-quarter", "t": 1.25, "values": {"unobservable": 1}}
+{"type": "run_end", "run": "gtk4-dashboard-r1-a1", "status": "valid", "runtime_reasons": []}
