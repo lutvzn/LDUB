@@ -1,0 +1,2 @@
+
+(ldub-gtk4:13983): Gdk-WARNING **: 02:54:27.083: Cannot get portal org.freedesktop.portal.Inhibit version: GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface “org.freedesktop.portal.Inhibit”

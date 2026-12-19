@@ -1,0 +1,4 @@
+
+(ldub-gtk4:14050): Gdk-WARNING **: 02:55:17.475: Cannot get portal org.freedesktop.portal.Inhibit version: GDBus.Error:org.freedesktop.DBus.Error.InvalidArgs: No such interface “org.freedesktop.portal.Inhibit”
+
+(ldub-gtk4:14050): Gdk-WARNING **: 02:55:20.293: Duplicate call to gdk_frame_timings_presented() with different values: presentation time is 6.63ms off from expected
