@@ -817,7 +817,21 @@ dependencies = [
  "serde_json",
  "sha2",
  "wayland-client",
+ "wayland-protocols-misc",
  "wayland-protocols-wlr",
+]
+
+[[package]]
+name = "ldub-textcheck"
+version = "0.1.0"
+dependencies = [
+ "cxx",
+ "cxx-qt",
+ "cxx-qt-build",
+ "cxx-qt-lib",
+ "gtk4",
+ "rune",
+ "rune-kit",
 ]
 
 [[package]]
@@ -2130,6 +2144,19 @@ dependencies = [
  "bitflags",
  "wayland-backend",
  "wayland-client",
+ "wayland-scanner",
+]
+
+[[package]]
+name = "wayland-protocols-misc"
+version = "0.3.12"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6e9567599ef23e09b8dad6e429e5738d4509dfc46b3b21f32841a304d16b29c8"
+dependencies = [
+ "bitflags",
+ "wayland-backend",
+ "wayland-client",
+ "wayland-protocols",
  "wayland-scanner",
 ]
 

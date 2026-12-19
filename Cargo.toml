@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["crates/workload", "crates/runner", "apps/gtk4", "apps/qt6", "apps/rune"]
+members = ["crates/workload", "crates/runner", "apps/gtk4", "apps/qt6", "apps/rune", "tools/textcheck"]
 
 [workspace.package]
 version = "0.1.0"

@@ -3,6 +3,7 @@
 
 mod gpu;
 mod hypr;
+mod ime;
 mod labwc;
 mod meta;
 mod niri;
@@ -37,7 +38,9 @@ const USAGE: &str = "usage:
       Print machine and build metadata.
   ldub-runner place PID | grab PID FILE | pointer PID ACTION...
       Manual interaction checks: place a window like a timed run, screenshot it,
-      or send real pointer input (move/click/drag/scroll, window-local px).";
+      or send real pointer input (move/click/drag/scroll, window-local px).
+  ldub-runner ime PREEDIT COMMIT [HOLD_SECS]
+      Act as a Wayland input method: show PREEDIT in the focused text field, then commit COMMIT.";
 
 struct Opts(BTreeMap<String, String>, Vec<String>);
 
@@ -119,6 +122,7 @@ fn main() {
             grab(pid, Path::new(file)).unwrap_or_else(|e| die(&e));
         }
         "pointer" => pointer::cli(&args[1..]).unwrap_or_else(|e| die(&e)),
+        "ime" => ime::cli(&args[1..]).unwrap_or_else(|e| die(&e)),
         _ => die(USAGE),
     }
 }

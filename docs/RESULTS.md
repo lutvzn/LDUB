@@ -291,3 +291,7 @@ Invalid attempts (excluded): qt6 1.
 - `results/*-oak*`, `results/*-ally*`: run with the `Schedule.qml` fix (timer interval capped at 250 ms). This fix is committed.
 - The laptop's labwc and Hyprland sets were not rerun with the committed `Schedule.qml` fix.
 
+
+## Screen readers and input methods
+
+See [results/a11y-ime-laptop-hyprland/README.md](../results/a11y-ime-laptop-hyprland/README.md): all three accept a Japanese input method and expose their controls to screen readers; GTK offers no AT-SPI action on its check box, and only GTK exposes the list as a list.
